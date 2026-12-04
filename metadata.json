@@ -1,0 +1,6 @@
+{
+  "name": "ميزو",
+  "description": "تطبيق تعليمي تفاعلي للصف الثاني الإعدادي للتمييز بين المفاهيم الجغرافية المتشابهة عبر البطاقات القلابة واختبارات التصنيف.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
